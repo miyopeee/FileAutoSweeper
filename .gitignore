@@ -1,0 +1,25 @@
+# Build output / ビルド出力
+*.exe
+*.pdb
+bin/
+obj/
+
+# Release zip (output of tools/make-release.ps1) / 配布 zip の出力先
+release/
+
+# Created at run time next to the exe / 実行時に exe の隣にできるファイル
+setting_FileAutoSweeper/
+
+# Test output / 試験の出力
+_tests/build/
+_tests/run/
+_tests/sandbox/
+_tests/run_tests_result.txt
+_tests/tray_preview.png
+
+# Local-only check words for the release script / 配布スクリプト用の非公開の検査語
+tools/*.local.txt
+
+# Working files / 作業ファイル
+*.clip
+*.lnk
